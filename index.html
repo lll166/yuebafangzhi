@@ -4511,7 +4511,8 @@ const TYPES=[
   {id:'mb_gaoya',   name:'高雅月巴',    img:'https://origin.picgo.net/2026/10/29/efe0df586c4c004111696f268f68aae61c403392db6a810a.th.png',
     imgs:[{url:'https://origin.picgo.net/2026/10/29/efe0df586c4c004111696f268f68aae61c403392db6a810a.th.png', by:'鲸弑'}], r:3, v:50, t:500, cond:null, color:'#6b5b95', shape:'tall'},
   {id:'mb_long',    name:'long～long～巴～', img:'https://origin.picgo.net/2026/10/23/longlongd4f08c948bb96bfa.th.png', r:3, v:48, t:480, cond:null, color:'#f0a868', shape:'wide'},
-  {id:'bairi', name:'百日月巴',  r:6, v:3000, t:3600, cond:{t:'dexfirst', n:99}, weight:0.1, color:'#ffd54f', shape:'big'},
+  {id:'bairi', name:'百日月巴',  img:'https://origin.picgo.net/2026/12/05/19c9b8397235e8a0f948733db42fc728d702ffef820fa001.gif',
+    imgs:[{url:'https://origin.picgo.net/2026/12/05/19c9b8397235e8a0f948733db42fc728d702ffef820fa001.gif', by:'匿名'}], r:6, v:3000, t:3600, cond:{t:'dexfirst', n:99}, weight:0.1, color:'#ffd54f', shape:'big'},
 ];
 /* 第二图鉴：第一图鉴集齐 DEX1_MIN（=85）个月巴后开启（掉落池合并）。字段格式与 TYPES 一致，
    后续扩充时直接追加即可；第二图鉴月巴与第一图鉴生长速度一致（见 growDur）。 */
@@ -4571,7 +4572,8 @@ const TYPES2=[
   {id:'m2_baoshi', name:'宝石月巴',  r:4, v:80, t:720, cond:{t:'travel', s:'珍珠'}, color:'#4dd0e1', shape:'cube'},
   {id:'m2_long',   name:'龙月巴',    r:4, v:120,t:900, cond:{t:'travel', d:'snow', n:5}, color:'#d15852', shape:'big'},
   {id:'m2_fenghuang',name:'凤凰月巴',r:5, v:200, t:1500, cond:{t:'travel', d:'snow', n:8}, color:'#ff7043', shape:'rainbow'},
-  {id:'m2_jiguang',name:'极光月巴',  r:5, v:180, t:1200, cond:{t:'travel', c:'D3'}, color:'#7e57c2', shape:'rainbow'},
+  {id:'m2_jiguang',name:'极光月巴',  img:'https://origin.picgo.net/2026/12/05/9a1b367d1dfe89b6d08dae70bac8eb5d4d31c39a2b3ccb11.th.png',
+    imgs:[{url:'https://origin.picgo.net/2026/12/05/9a1b367d1dfe89b6d08dae70bac8eb5d4d31c39a2b3ccb11.th.png', by:'匿名'}], r:5, v:180, t:1200, cond:{t:'travel', c:'D3'}, color:'#7e57c2', shape:'rainbow'},
   {id:'m2_xiangrui',name:'祥瑞月巴',  r:6, v:2000, t:3600, cond:{t:'travel', s:'极光尘'}, weight:0.01, color:'#e6c44c', shape:'big'},
   {id:'m2_huntun',name:'馄饨月巴',  r:5, v:260, t:1500, cond:{t:'travel', s:'热可可'}, weight:0.01, color:'#f6c557', shape:'round'},
   {id:'m2_baba',  name:'巴巴月巴',  r:4, v:70, t:700, cond:{t:'travel', c:'C4'}, color:'#f48fb1', shape:'round'},
@@ -4653,7 +4655,8 @@ const TYPES2=[
     r:4, v:76,  t:750,  cond:{t:'travel', d:'dream', n:3}, color:'#7b5fb0', shape:'round'},
   {id:'m2_yingmeng', name:'噩梦月巴',  img:'https://origin.picgo.net/2026/10/26/---Yidi-Nyaomi-Li71ed6a1aadb0f706.th.png',
     imgs:[{url:'https://origin.picgo.net/2026/10/26/---Yidi-Nyaomi-Li71ed6a1aadb0f706.th.png', by:'Nyaomi'}], r:4, v:82,  t:780,  cond:{t:'travel', s:'噩梦连线'}, color:'#5a4a8a', shape:'ghost'},
-  {id:'m2_zhinian',  name:'执念月巴',  r:4, v:86,  t:800,  cond:{t:'travel', s:'执念之影'}, color:'#4a3f66', shape:'tall'},
+  {id:'m2_zhinian',  name:'执念月巴',  img:'https://origin.picgo.net/2026/12/05/387e705b483dff862790abebb3119ef5a06361c535cf8eda.th.png',
+    imgs:[{url:'https://origin.picgo.net/2026/12/05/387e705b483dff862790abebb3119ef5a06361c535cf8eda.th.png', by:'匿名'}], r:4, v:86,  t:800,  cond:{t:'travel', s:'执念之影'}, color:'#4a3f66', shape:'tall'},
   {id:'m2_xinglai',  name:'清醒月巴',  img:'https://origin.picgo.net/2026/10/31/e49cc43aeee1e35be6f6424f785183bd2eaaa3c401aef606.th.png',
     imgs:[{url:'https://origin.picgo.net/2026/10/31/e49cc43aeee1e35be6f6424f785183bd2eaaa3c401aef606.th.png', by:'Nyaomi'}], r:4, v:80,  t:770,  cond:{t:'travel', s:'昨日残响'}, color:'#b9a8e0', shape:'star'},
   {id:'m2_mengyan',  name:'梦魇月巴',  img:'https://origin.picgo.net/2026/11/02/ab775743f8267d63d65b81c28917666e56f8ef46bb82723e.th.png',
@@ -4669,7 +4672,8 @@ const TYPES2=[
     imgs:[{url:'https://origin.picgo.net/2026/11/02/b241fdcc94f78a8b329c05fb8b649e228685080cf550e065.th.png', by:'Nyaomi'}], r:4, v:76,  t:750,  cond:{t:'travel', d:'atlantis', n:3}, color:'#3f7fb5', shape:'round'},
   {id:'m2_merfolk',  name:'人鱼月巴',  r:4, v:84,  t:790,  cond:{t:'travel', s:'人鱼鳞'}, color:'#4fb0c9', shape:'drop'},
   {id:'m2_seal',     name:'秘术月巴',  r:4, v:82,  t:780,  cond:{t:'travel', s:'秘术卷轴'}, color:'#7a6fd0', shape:'star'},
-  {id:'m2_seaking',  name:'海底王月巴', r:5, v:252, t:1470, cond:{t:'travel', d:'atlantis', n:5}, weight:0.01, color:'#2f6fa8', shape:'rainbow'},
+  {id:'m2_seaking',  name:'海底王月巴', img:'https://origin.picgo.net/2026/12/05/f55b13ad30d56fa6ab0d9df13390c852a3a1b39ee81f0fc8.th.png',
+    imgs:[{url:'https://origin.picgo.net/2026/12/05/f55b13ad30d56fa6ab0d9df13390c852a3a1b39ee81f0fc8.th.png', by:'匿名', note:'帝王待遇，隔壁月巴都馋哭了'}], r:5, v:252, t:1470, cond:{t:'travel', d:'atlantis', n:5}, weight:0.01, color:'#2f6fa8', shape:'rainbow'},
   /* —— 人鱼之海（大海第四图）主题月巴 —— */
   {id:'m2_guihai',   name:'归海月巴',  r:4, v:75,  t:740,  cond:{t:'travel', d:'merfolk', n:3}, color:'#3fa9c9', shape:'drop'},
   {id:'m2_geyin',    name:'吟歌月巴',  r:4, v:82,  t:780,  cond:{t:'travel', s:'人鱼竖琴'}, color:'#5cc4d8', shape:'star'},
@@ -4837,6 +4841,10 @@ const YB_PIC_AUTHOR={
   m2_wailaizhe:'匿名',
   m2_shanhu:'匿名',
   m3_fly:'鲸弑',
+  m2_seaking:'匿名',
+  m2_zhinian:'匿名',
+  bairi:'匿名',
+  m2_jiguang:'匿名',
 };
 /* 每种月巴的「简介(文字)作者」by ID，图鉴详情弹窗简介末尾展示；未填则不显示文字作者 */
 const YB_TXT_AUTHOR={};
@@ -8693,7 +8701,7 @@ const I18N_LETTER={    // 信件正文：键=信件代号（A1…U13），字段
   G2:{t:{en:'Stele (upper half): "On the day King Tomato was crowned, the snow that had not ceased all year finally stopped. The only one who knelt at the foot of the steps and would not rise was the aide named Banny." \u2014 Seems like a loyal Banny, doesn\u2019t it.',ja:'碑文（上段）。「トマト陛下が戴冠された日、一年中やむことのなかった雪が止んだ。階の下に跪いたまま立ち上がろうとしなかったのは、バニーという名の補佐だけだった」——なんだか忠実なバニーだね。',ko:'비문(상단). "토마토 폐하께서 즉위하신 날, 일 년 내내 그치지 않던 눈이 그쳤다. 계단 아래에 무릎 꿇은 채 일어나지 않으려 한 이는 버니라는 이름의 보좌뿐이었다." — 꽤 충직한 버니 같지?'}},
   G3:{t:{en:'Stele (lower half): "... there was a minister, Banny, who remonstrated three times and was not heeded, and so departed. On the day the emperor fell, this one alone was not at his side." \u2014 I can only read this far; from here on the rest of the inscription is buried in snow.',ja:'碑文（下段）。「……臣にバニーあり、三度諫めて容れられず、遂に去る。帝崩ずるの日、独りこの者だけが左右に在らず」——ここまでしか読めない。残りの字はここから雪に埋もれている。',ko:'비문(하단). "……신하 버니가 있어 세 번 간하였으나 받아들여지지 않아 마침내 떠났다. 황제가 붕어한 날, 홀로 이 사람만이 곁에 없었다." — 여기까지만 읽을 수 있다. 나머지 글자는 여기서부터 눈에 묻혀 있다.'}},
   G4:{t:{en:'Torn page: "The whole court said Banny stood at the very peak of ministers. His Majesty only smiled and said nothing \u2014 and at night he left the brightest moon lamp for the one who always stood outside the door until the latest hour."',ja:'破れ頁。「宮中はこぞってバニーが臣下の極みにあると言った。陛下は笑って答えず、夜になると、いつも門の外で最も遅くまで立っている者に、いちばん明るい月の灯を残された」',ko:'찢긴 페이지. "조정에서는 모두 버니가 신하의 정점에 있다고 했다. 폐하께서는 웃기만 하고 답하지 않으셨으며, 밤이면 늘 문밖에서 가장 늦게까지 서 있는 이에게 가장 밝은 달 등불을 남겨 두셨다."'}},
-  G5:{t:{en:'Palace wall inscription: "What King Tomato loved most was still Banny. Seven dishes of his favourite food were served each day, and His Majesty ate only what Banny had personally tested for poison." \u2014 I copied this one down. Quite a charming tale, isn\u2019t it?',ja:'宮牆の題記。「トマト陛下が最も愛したのはやはりバニーだった。毎日七皿の好物が運ばれたが、陛下はバニーが自ら毒見したものしか召し上がらなかった」——これは書き写しておいた。ちょっとした逸話だろう？',ko:'궁벽 제기. "토마토 폐하께서 가장 사랑한 것은 역시 버니였다. 날마다 일곱 접시의 좋아하는 음식이 올라왔지만, 폐하께서는 버니가 직접 독을 살핀 것만 드셨다." — 이건 베껴 두었다. 꽤 흥미로운 이야기지?'}},
+  G5:{t:{en:'Palace wall inscription: "What King Tomato loved most was still Banny. Seven dishes of his favourite food were served each day, and His Majesty ate only what Banny had personally tested for poison." \u2014 I copied this one down. Quite a charming tale, isn\u2019t it?',ja:'宮殿の壁に記された一文。「トマト陛下が最も愛していたのは、やはりバニーだった。毎日七皿の好物が献上されたが、陛下はバニーが自ら毒見をしたものしか召し上がらなかった」——この一節を書き写しておいたよ。なかなか興味深い話だと思わない？',ko:'궁벽 제기. "토마토 폐하께서 가장 사랑한 것은 역시 버니였다. 날마다 일곱 접시의 좋아하는 음식이 올라왔지만, 폐하께서는 버니가 직접 독을 살핀 것만 드셨다." — 이건 베껴 두었다. 꽤 흥미로운 이야기지?'}},
   G6:{t:{en:'Fragment: "The emperor fell ill. Banny kept watch in the bedchamber for forty-nine days without taking off his armour. When someone urged him to rest, he said: His Majesty has not yet dismissed me." \u2014 The histories must be exaggerating, surely?',ja:'残巻。「帝、病む。バニーは寝殿に四十九日こもり、鎧を解かなかった。休むよう勧める者に、陛下はまだボクをお下がりと言っていない、と言った」——史書の誇張だろう？',ko:'잔권. "황제가 병들었다. 버니는 침전에서 마흔아흐레를 지키며 갑옷을 풀지 않았다. 쉬라고 권하는 이에게, 폐하께서 아직 나를 물리치지 않으셨다고 말했다." — 사서의 과장이겠지?'}},
   G7:{t:{en:'Broken stele: "King Tomato passed away on a snowy night; his age is unknown. The burial place is a mystery \u2014 some say the ice lake, some say the ruins, and some say his shadow is in every one of them."',ja:'折れた碑。「トマト陛下は雪の夜に崩御された。年齢は不明。葬られた場所は謎——氷の湖だと言う者も、遺跡だと言う者も、どの場所にも彼の影があると言う者もいる」',ko:'부러진 비. "토마토 폐하께서는 눈 내리던 밤에 붕어하셨다. 나이는 알 수 없다. 묻히신 곳은 수수께끼다——얼음 호수라고 하는 이도, 유적이라고 하는 이도, 어느 곳에나 그의 그림자가 있다고 하는 이도 있다."'}},
   G8:{t:{en:'Torn page: "The empire crumbled and everyone scattered. Only Banny still stood in the empty hall, reporting affairs of state to a chair no one would sit in again. He said: His Majesty simply has not come back yet."',ja:'破れ頁。「帝国は傾き、人々は散り散りになった。それでもバニーだけは空の大殿に立ち、もう誰も座らぬ椅子に向かって政務を報告していた。陛下はまだお戻りになっていないだけだ、と彼は言った」',ko:'찢긴 페이지. "제국이 무너지고 사람들은 흩어졌다. 그래도 버니만은 빈 대전에 서서, 이제 아무도 앉지 않는 의자에게 정무를 보고했다. 폐하께서는 아직 돌아오지 않으셨을 뿐이라고 그는 말했다."'}},
